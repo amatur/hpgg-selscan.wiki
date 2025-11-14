@@ -1,5 +1,3 @@
-# Tutorial: SLiM Simulations – Generating Genetic Data
-
 Welcome to the `hpgg-selscan` tutorial! In this chapter, we start at the very beginning: creating the genetic data we’ll analyze later. Think of it as setting up a virtual lab to grow populations and observe how their genes change over time.
 
 ---
