@@ -1,5 +1,3 @@
-# Tutorial: Population Genetics Selection Workflow
-
 This project demonstrates how genetic variation evolves in simulated populations and how to analyze it to detect signals of natural selection. The workflow includes generating simulated data, processing genealogies, creating standardized variant files, and performing selection scans using widely used statistical methods. The workflow is designed to run efficiently on high-performance computing clusters.
 
 ---
