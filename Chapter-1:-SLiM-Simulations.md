@@ -1,5 +1,3 @@
-# Chapter 1: SLiM Simulations
-
 Welcome to the `hpgg-selscan` project tutorial! We're starting at the very beginning, learning how to create the genetic data we'll analyze later. Think of this first step as setting up a virtual laboratory to grow populations and observe how their genes change over many generations.
 
 ### What Problem Are We Solving?
