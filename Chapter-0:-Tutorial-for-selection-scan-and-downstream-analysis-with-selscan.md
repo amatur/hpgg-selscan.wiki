@@ -20,3 +20,6 @@ flowchart TD
     VCF --> Subsample
     Subsample --> SingleScan
     Subsample --> CrossScan
+
+
+*Some sections of this tutorial were drafted with the assistance of ChatGPT (OpenAI).*
