@@ -1,4 +1,6 @@
-This project demonstrates how genetic variation evolves in simulated populations and how to analyze it to detect signals of natural selection. The workflow includes generating simulated data, processing genealogies, creating standardized variant files, and performing selection scans using widely used statistical methods. The workflow is designed to run efficiently on high-performance computing clusters.
+This project demonstrates how genetic variation evolves in simulated populations and how to analyze it to detect signals of natural selection. The workflow includes generating simulated data, processing genealogies, creating standardized variant files, and performing selection scans using widely used statistical methods. The workflow is designed to run efficiently on high-performance computing clusters.   
+
+*Some sections of this tutorial were drafted with the assistance of ChatGPT (OpenAI).*  
 
 ---
 
@@ -19,7 +21,5 @@ flowchart TD
     Proc --> VCF
     VCF --> Subsample
     Subsample --> SingleScan
-    Subsample --> CrossScan
+    Subsample --> CrossScan.   
 
-
-*Some sections of this tutorial were drafted with the assistance of ChatGPT (OpenAI).*
